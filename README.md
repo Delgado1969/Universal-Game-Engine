@@ -1,6 +1,6 @@
 # 🌌 Universal-Game-Engine (v6.0-stable)
 
-![Build Status](https://shields.io)
+![Build Status](https://img.shields.io/badge/Build_Status-Alfa-orange)
 ![Version](https://shields.io)
 ![Latency](https://shields.io)
 ![License](https://shields.io)

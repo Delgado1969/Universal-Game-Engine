@@ -1,10 +1,10 @@
 # 🌌 Universal-Game-Engine (v6.0-stable)
 
-![Build Status](https://img.shields.io/badge/Build_Status-Alfa-f39f37?labelColor=black&colorB=5865F2)
 ![Build Status](https://img.shields.io/badge/Build_Status-Alfa-orange)
-![Version](https://shields.io)
-![Latency](https://shields.io)
-![License](https://shields.io)
+![Version](https://img.shields.io/badge/Version-6.0-blue)
+![License](https://img.shields.io/badge/License-EULA-red)
+![Latency](https://img.shields.io/badge/Latency-3MQ-green)
+
 
 Motor de simulación cósmica en tiempo real basado en arquitectura de bloques 4D enrollados sobre sí mismos. Diseñado para ejecutar millones de instancias de conciencia simultáneas mediante renderizado cuántico bajo demanda.
 
